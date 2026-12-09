@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- ⚠️ 第 3 步从 Google Search Console 获取后替换这里 -->
+    <!-- ⚠️ 从 Google Search Console 获取验证代码后替换下面的 content 值 -->
     <meta name="google-site-verification" content="YOUR_VERIFICATION_CODE" />
     <title>Miracle Tachograph - 行车记录仪</title>
     <style>
@@ -21,6 +21,15 @@
         ul { padding-left: 24px; }
         li { margin-bottom: 8px; }
         a { color: #1a73e8; }
+        .disclaimer {
+            background: #f5f5f5;
+            padding: 16px 20px;
+            border-radius: 8px;
+            margin-top: 32px;
+            font-size: 14px;
+            color: #666;
+            border-left: 4px solid #1a73e8;
+        }
         .footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid #eee; color: #999; font-size: 14px; }
     </style>
 </head>
@@ -37,22 +46,37 @@
         <li><strong>GPS 速度记录</strong>：实时显示行车速度、位置、方向，并叠加在视频上</li>
         <li><strong>循环录制</strong>：自动覆盖旧视频，节省存储空间</li>
         <li><strong>事件锁定</strong>：紧急情况下锁定当前视频片段，防止被覆盖</li>
-        <li><strong>云备份</strong>：将锁定的视频片段备份到用户的 Google Drive</li>
+        <li><strong>云备份</strong>：将锁定的视频片段备份到用户的 Google Drive（可选）</li>
         <li><strong>回放查看</strong>：在应用内查看已录制的视频</li>
+        <li><strong>Android Auto 支持</strong>：在车载屏幕上显示录制状态</li>
+        <li><strong>订阅服务</strong>：提供 Plus 和 Pro 订阅方案，解锁更高分辨率和更多云存储</li>
     </ul>
 
     <h2>数据收集与使用</h2>
     <p>本应用收集以下数据以提供行车记录服务：</p>
     <ul>
-        <li>视频和音频（行车记录内容）</li>
-        <li>GPS 位置、速度和方向（用于视频叠加和速度显示）</li>
+        <li>视频和音频（行车记录内容，存储在设备本地）</li>
+        <li>GPS 位置、速度和方向（用于视频叠加和速度显示，需用户授权）</li>
         <li>设备信息（型号、系统版本，用于兼容性优化）</li>
         <li>崩溃日志（用于改进应用稳定性）</li>
+        <li>广告标识符（仅免费版，用于展示广告）</li>
+        <li>Google 账号邮箱（仅在用户启用云备份时）</li>
     </ul>
-    <p>详细信息请查看 <a href="privacy_policy_cn.html">隐私政策</a>。</p>
+    <p>我们<strong>不会出售</strong>您的个人信息。详细信息请查看 <a href="privacy_policy_cn.html">隐私政策</a>。</p>
+
+    <h2>订阅方案</h2>
+    <ul>
+        <li><strong>免费版</strong>：1080p 录制，含广告，1 个事件云备份（5 天）</li>
+        <li><strong>Plus</strong>：2K 录制，无广告，30 天云备份（50GB）</li>
+        <li><strong>Pro</strong>：4K 录制，无广告，90 天云备份（200GB），全部录像备份</li>
+    </ul>
 
     <h2>联系我们</h2>
-    <p>如有问题或建议，请发送邮件至：<a href="mailto:wuysdhj@gmail.com">your-email@gmail.com</a></p>
+    <p>如有问题或建议，请发送邮件至：<a href="mailto:wuysdhj@gmail.com">wuysdhj@gmail.com</a></p>
+
+    <div class="disclaimer">
+        <strong>Google API 合规声明：</strong>本应用使用 Google API 访问 Google Drive 等服务。我们确保本应用不会将 Google API 用于生成未经当事人同意的私密图像（AI NCII）或任何违反《Google API 服务条款》的用途。本应用仅用于行车记录、视频管理和云备份等合法用途。
+    </div>
 
     <div class="footer">
         <p>&copy; 2026 Miracle Soft. 保留所有权利。</p>
